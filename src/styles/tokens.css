@@ -1,6 +1,6 @@
 /*
  * Design Tokens — الألوان من دليل الهوية البصرية السورية (syrian.zone/syid).
- * الطبقة الأولى: ألوان اللوحة الخام (تُطابق src/config/tokens.ts).
+ * الطبقة الأولى: ألوان اللوحة الخام.
  * الطبقة الثانية: أدوار دلالية تتبدّل بين الثيمين الداكن والفاتح.
  * المكونات تستخدم الأدوار الدلالية فقط، فيكفي هذا الملف لتغيير الثيم كاملاً.
  */
@@ -9,12 +9,6 @@
  * خط الموقع: «المراعي» (Almarai) — مفتوح المصدر بترخيص SIL OFL 1.1، مضمَّن محلياً
  * (WOFF2 عبر @fontsource/almarai، انظر src/main.tsx) فيراه كل الزوار كما هو.
  * أوزانه: 300 · 400 · 700 · 800.
- *
- * خط الهوية الرسمي «قمرة» مدفوع ولا يُضمَّن دون رخصة ويب. عند توفرها ضع ملفات WOFF2
- * في public/fonts، فعّل التعريف التالي، ثم أضف 'Qomra' في أول --font وفي config/tokens.ts:
- *
- * @font-face { font-family: 'Qomra'; font-weight: 400; font-display: swap; src: url('/fonts/qomra-regular.woff2') format('woff2'); }
- * @font-face { font-family: 'Qomra'; font-weight: 700; font-display: swap; src: url('/fonts/qomra-bold.woff2') format('woff2'); }
  */
 
 :root {
@@ -64,11 +58,9 @@
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --duration: 420ms;
-  --z-stage: 0;
   --z-overlay: 10;
   --z-modal: 20;
-  --z-loading: 30;
-  /* floating dock: bottom-docked in simple mode; layers above it (toast, page padding) offset by these */
+  /* floating dock: layers above it (toast, page padding) offset by these */
   --dock-h: 3.5rem;
   --dock-gap: 1rem;
 }
